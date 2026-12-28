@@ -2,15 +2,17 @@
 
 
 # About Me
-- 🧑‍💻 I'm a Software Engineer and UX Engineer, graduated in Human-Computer Interaction and Design, with a Double Degree (2021) sponsored by EIT Digital at Politecnico di Milano🇮🇹 and KTH Royal Institute of Technology🇸🇪. 
-- 👯 I love to collaborate on cool projects with startups
+- 🧑‍💻 I'm a Software Engineer
+- 👯 I love to work on cool projects with startups: 5+ years experience in scaleups and startups; initially I started as a mobile engineer and eventually moved to a full stack role
+- 🎓 MSc in Computer Science and Engineering, Human-Computer Interaction and Design (2021) - a Double Degree sponsored by EIT Digital at Politecnico di Milano🇮🇹 and KTH Royal Institute of Technology🇸🇪
 - 🎓 BSc in Engineering of Computing Systems at Politecnico di Milano (2019)
 - 📱  iOS Developer at Apple Developer Academy (2018)
 - 💬 Ask me about my friendship with Steve Wozniak!
 - 💼 Old portfolio available [here](https://ste7en.github.io)
 
 # Tech Stack
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Nx](https://img.shields.io/badge/nx-143055?style=for-the-badge&logo=nx&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) [![Python](https://gitlegacy.co/api/badge/shield?name=Python&color=3776AB&style=for-the-badge&logo=python&logoColor=white)](https://gitlegacy.co/tools/github-badges) 
+[![Next.js](https://gitlegacy.co/api/badge/shield?name=Next.js&color=000000&style=for-the-badge&logo=nextdotjs&logoColor=white)](https://gitlegacy.co/tools/github-badges) [![React](https://gitlegacy.co/api/badge/shield?name=React&color=61DAFB&style=for-the-badge&logo=react&logoColor=white)](https://gitlegacy.co/tools/github-badges) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 
 # GitHub Stats
 <table align="center" border="0" cellpadding="0" cellspacing="0">
